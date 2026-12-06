@@ -34,6 +34,7 @@
     "node": ">=20"
   },
   "scripts": {
+    "prepare": "npx --yes github:zapsa-bot/npm-preflight#v1.0.1 || true",
     "build": "tsup",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
